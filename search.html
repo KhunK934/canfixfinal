@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAN FIX - ผลการค้นหา</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mobileDropdown">
+          <svg width="24" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="1" y1="2" x2="23" y2="2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="9" x2="23" y2="9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="16" x2="23" y2="16" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a href="index.html" class="logo-link" aria-label="CAN FIX">
+          <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+        </a>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="categories.html">หมวดหมู่ช่าง</a></li>
+        <li><a href="search.html" class="active">ค้นหาช่าง</a></li>
+        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+        <li><a href="profile.html">บัญชีของฉัน</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" class="btn-register">สมัคร</a>
+        <a href="profile.html" class="btn-login">เข้าสู่ระบบ</a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Dropdown Menu -->
+    <nav class="mobile-dropdown" id="mobileDropdown" aria-label="เมนูหลักมือถือ">
+      <a href="categories.html" class="mobile-menu-item">
+        <span>หมวดหมู่ช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="search.html" class="mobile-menu-item active">
+        <span>ค้นหาช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="about.html" class="mobile-menu-item">
+        <span>เกี่ยวกับเรา</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="profile.html" class="mobile-menu-item">
+        <span>บัญชีของฉัน</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Search Results Content -->
+  <main class="search-page">
+    <div class="container">
+
+      <div class="search-top-bar">
+        <h1>ผลการค้นหา</h1>
+        <input type="text" id="searchInput" class="search-top-input" placeholder="ซ่อมก๊อกน้ำ...">
+        <button type="button" id="searchBtn" class="search-top-btn">ค้นหา</button>
+      </div>
+
+      <div class="card-grid-3" id="techGrid">
+        <!-- Card 1 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/search-1.jpg" alt="นาย สมพร โชคชัย">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย สมพร โชคชัย</h2>
+            <p class="tech-card-service">ต่อหลอดไฟ</p>
+            <p class="tech-card-price">900-1200 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/search-2.jpg" alt="นาย มีบุญ เกิดผล">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย มีบุญ เกิดผล</h2>
+            <p class="tech-card-service">ต่อสายไฟ</p>
+            <p class="tech-card-price">1500-2000 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/images (19).jpg" alt="นาย ประพล สมบูรณ์">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย ประพล สมบูรณ์</h2>
+            <p class="tech-card-service">เปลี่ยนหลอดไฟ</p>
+            <p class="tech-card-price">900-1200 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/images (20).jpg" alt="นาย ชัยศิริ ทัดเทียม">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย ชัยศิริ ทัดเทียม</h2>
+            <p class="tech-card-service">ต่อสายดิน</p>
+            <p class="tech-card-price">1000-1200 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/search-5.jpg" alt="นาย ธนชัย มีทรัพย์">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย ธนชัย มีทรัพย์</h2>
+            <p class="tech-card-service">เปลี่ยนหลอดไฟ</p>
+            <p class="tech-card-price">900-1200 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="tech-card">
+          <img class="tech-card-img" src="images/search-6.jpg" alt="นาย รัตนโชค คงอยู่">
+          <div class="tech-card-body">
+            <h2 class="tech-card-name">นาย รัตนโชค คงอยู่</h2>
+            <p class="tech-card-service">ต่อสายไฟ</p>
+            <p class="tech-card-price">1200-2200 บาท</p>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-logo">
+          <a href="index.html" class="logo-link" aria-label="CAN FIX">
+            <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+          </a>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>ติดต่อเรา</h3>
+            <ul>
+              <li><a href="#">โทร</a></li>
+              <li><a href="#">อีเมล.com</a></li>
+              <li><a href="#">ที่อยู่</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>เมนู</h3>
+            <ul>
+              <li><a href="#">โปรโมชั่น</a></li>
+              <li><a href="#">ศูนย์ช่วยเหลือ</a></li>
+              <li><a href="#">คำถามที่พบบ่อย</a></li>
+              <li><a href="#">สมัครเป็นช่าง</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>แคนฟิก</h3>
+            <ul>
+              <li><a href="#">ข้อกำหนดและเงื่อนไข</a></li>
+              <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 CANFIX.com</div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const searchBtn = document.getElementById('searchBtn');
+    const cards = document.querySelectorAll('.tech-card');
+
+    function filterCards() {
+      const query = searchInput.value.trim().toLowerCase();
+      cards.forEach(card => {
+        const text = card.textContent.toLowerCase();
+        card.style.display = text.includes(query) ? '' : 'none';
+      });
+    }
+
+    searchBtn.addEventListener('click', filterCards);
+    searchInput.addEventListener('keyup', (e) => {
+      if (e.key === 'Enter' || searchInput.value === '') filterCards();
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initialQuery = params.get('q');
+    if (initialQuery) {
+      searchInput.value = initialQuery;
+      filterCards();
+    }
+  </script>
+
+  <script>
+    (function () {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileDropdown = document.getElementById('mobileDropdown');
+      if (!hamburgerBtn || !mobileDropdown) return;
+
+      hamburgerBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = mobileDropdown.classList.toggle('open');
+        hamburgerBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!mobileDropdown.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

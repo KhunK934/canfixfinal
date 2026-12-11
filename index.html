@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAN FIX - หน้าแรก</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mobileDropdown">
+          <svg width="24" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="1" y1="2" x2="23" y2="2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="9" x2="23" y2="9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="16" x2="23" y2="16" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a href="index.html" class="logo-link" aria-label="CAN FIX">
+          <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+        </a>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="categories.html">หมวดหมู่ช่าง</a></li>
+        <li><a href="search.html">ค้นหาช่าง</a></li>
+        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+        <li><a href="profile.html">บัญชีของฉัน</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" class="btn-register">สมัคร</a>
+        <a href="profile.html" class="btn-login">เข้าสู่ระบบ</a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Dropdown Menu -->
+    <nav class="mobile-dropdown" id="mobileDropdown" aria-label="เมนูหลักมือถือ">
+      <a href="categories.html" class="mobile-menu-item">
+        <span>หมวดหมู่ช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="search.html" class="mobile-menu-item">
+        <span>ค้นหาช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="about.html" class="mobile-menu-item">
+        <span>เกี่ยวกับเรา</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="profile.html" class="mobile-menu-item">
+        <span>บัญชีของฉัน</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <img src="images/Rectangle 1.png" alt="CAN FIX โปรโมชั่นลูกค้าใหม่">
+  </section>
+
+  <!-- ประเภทของช่าง -->
+  <section class="home-categories">
+    <div class="container">
+      <h2 class="section-title-teal">ประเภทของช่าง</h2>
+      <p class="section-sub-teal">บริการที่ได้รับความนิยมมากที่สุด</p>
+
+      <div class="category-icon-grid">
+        <a href="categories.html#electrician" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="60" height="60" viewBox="0 0 64 64" fill="#000000">
+              <path d="M36 4L14 36H31L27 60L50 28H33L36 4Z"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างไฟ</span>
+        </a>
+
+        <a href="categories.html#plumber" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="60" height="60" viewBox="0 0 64 64" fill="#000000">
+              <path d="M32 8C32 8 14 28.5 14 41C14 50.9 22.1 58 32 58C41.9 58 50 50.9 50 41C50 28.5 32 8 32 8ZM24 38C22.3 38 21 36.7 21 35C21 30.8 24.5 25.5 27.2 22.2C27.8 21.5 28.9 21.9 28.9 22.8C28.9 26.8 26.8 38 24 38Z"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างประปา</span>
+        </a>
+
+        <a href="categories.html#carpenter" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="60" height="60" viewBox="0 0 64 64" fill="#000000">
+              <path d="M51.5 20.5L43.5 12.5C41.2 10.2 37.5 9.5 33.5 11.2L30.8 14L35.2 18.4L13.5 40.1C11.9 41.7 11.9 44.3 13.5 45.9L18.1 50.5C19.7 52.1 22.3 52.1 23.9 50.5L45.6 28.8L49.5 32.7L54.2 28C55.4 26.8 55.4 24.4 51.5 20.5Z"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างไม้</span>
+        </a>
+
+        <a href="categories.html#mechanic" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="68" height="60" viewBox="0 0 64 64" fill="#000000">
+              <path d="M22 14H42V19H35V23H45L50 28H56V23H60V43H56V38H50L45 45H23L17 39H12V44H8V24H12V29H17L22 23H29V19H22V14Z"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างยนต์</span>
+        </a>
+
+        <a href="categories.html#aircon" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="62" height="60" viewBox="0 0 64 64" fill="#000000">
+              <rect x="8" y="14" width="48" height="22" rx="4"/>
+              <rect x="14" y="29" width="36" height="3" fill="#ffffff"/>
+              <path d="M20 42C20 46 17 49 17 53M32 42V54M44 42C44 46 47 49 47 53" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างแอร์</span>
+        </a>
+
+        <a href="categories.html#locksmith" class="category-icon-item">
+          <div class="category-icon-box">
+            <svg width="60" height="60" viewBox="0 0 64 64" fill="#000000">
+              <path d="M41 11C33.8 11 28 16.8 28 24C28 25.8 28.4 27.5 29 29L12 46V53H20V48H25V43H30L35 38C36.9 38.7 38.9 39 41 39C48.2 39 54 33.2 54 26C54 18.8 48.2 11 41 11ZM44 23C41.8 23 40 21.2 40 19C40 16.8 41.8 15 44 15C46.2 15 48 16.8 48 19C48 21.2 46.2 23 44 23Z"/>
+            </svg>
+          </div>
+          <span class="category-icon-label">ช่างกุญแจ</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- บริการยอดนิยม -->
+  <section class="home-popular">
+    <div class="container">
+      <h2 class="section-title-dark">บริการยอดนิยม</h2>
+      <p class="section-sub-dark">บริการที่ได้รับความนิยมมากที่สุด</p>
+
+      <div class="card-grid-4">
+        <article class="service-card">
+          <img class="service-card-img" src="images/popular-1.jpg" alt="ซ่อมแซมระบบไฟ">
+          <div class="service-card-body">
+            <h3 class="service-card-title">ซ่อมแซมระบบไฟ</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/images (8).jpg" alt="วางท่อน้ำประปา">
+          <div class="service-card-body">
+            <h3 class="service-card-title">วางท่อน้ำประปา</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/popular-3.jpg" alt="ซ่อมเครื่องยนต์">
+          <div class="service-card-body">
+            <h3 class="service-card-title">ซ่อมเครื่องยนต์</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/images (18).jpg" alt="ซ่อมกลอนประตู">
+          <div class="service-card-body">
+            <h3 class="service-card-title">ซ่อมกลอนประตู</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="btn-center-wrap">
+        <a href="categories.html" class="btn-yellow">ดูเพิ่มเติม</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ผลงานช่าง -->
+  <section class="home-works">
+    <div class="container">
+      <h2 class="section-title-teal">ผลงานช่าง</h2>
+      <p class="section-sub-teal">ผลงานจากช่างทั้งหมดที่ได้รับความนิยมและคะแนนสูง</p>
+
+      <div class="card-grid-4">
+        <article class="service-card">
+          <img class="service-card-img" src="images/work-1.jpg" alt="เปลี่ยนหลังคา">
+          <div class="service-card-body">
+            <h3 class="service-card-title">เปลี่ยนหลังคา</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/images.jpg" alt="ปรับพื้นปูกระเบื้อง">
+          <div class="service-card-body">
+            <h3 class="service-card-title">ปรับพื้นปูกระเบื้อง</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/work-3.jpg" alt="บริการล้างแอร์">
+          <div class="service-card-body">
+            <h3 class="service-card-title">บริการล้างแอร์</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <img class="service-card-img" src="images/work-4.jpg" alt="ซ่อมเครื่องยนต์">
+          <div class="service-card-body">
+            <h3 class="service-card-title">ซ่อมเครื่องยนต์</h3>
+            <div class="stars" aria-label="5 ดาว">★★★★★</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="btn-center-wrap">
+        <a href="categories.html" class="btn-yellow">ดูเพิ่มเติม</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search CTA -->
+  <section class="home-search-cta">
+    <div class="container">
+      <h2>แคนฟิกรับต่อเติมซ่อมแซม<br>รวบรวมช่างทั่วประเทศ</h2>
+      <p>ค้นหาช่างที่ใกล้เคียงคุณที่สุดตอนนี้<br>เพื่อรับบริการที่รวดเร็วทันใจ</p>
+
+      <form class="home-search-form" action="search.html" method="get">
+        <input type="text" name="q" class="home-search-input" placeholder="ค้นหาบริการ...">
+        <button type="submit" class="home-search-btn">ค้นหา</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-logo">
+          <a href="index.html" class="logo-link" aria-label="CAN FIX">
+            <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+          </a>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>ติดต่อเรา</h3>
+            <ul>
+              <li><a href="#">โทร</a></li>
+              <li><a href="#">อีเมล.com</a></li>
+              <li><a href="#">ที่อยู่</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>เมนู</h3>
+            <ul>
+              <li><a href="#">โปรโมชั่น</a></li>
+              <li><a href="#">ศูนย์ช่วยเหลือ</a></li>
+              <li><a href="#">คำถามที่พบบ่อย</a></li>
+              <li><a href="#">สมัครเป็นช่าง</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>แคนฟิก</h3>
+            <ul>
+              <li><a href="#">ข้อกำหนดและเงื่อนไข</a></li>
+              <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 CANFIX.com</div>
+  </footer>
+
+  <script>
+    (function () {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileDropdown = document.getElementById('mobileDropdown');
+      if (!hamburgerBtn || !mobileDropdown) return;
+
+      hamburgerBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = mobileDropdown.classList.toggle('open');
+        hamburgerBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!mobileDropdown.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

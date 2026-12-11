@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAN FIX - หมวดหมู่ช่าง</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mobileDropdown">
+          <svg width="24" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="1" y1="2" x2="23" y2="2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="9" x2="23" y2="9" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="1" y1="16" x2="23" y2="16" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a href="index.html" class="logo-link" aria-label="CAN FIX">
+          <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+        </a>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="categories.html" class="active">หมวดหมู่ช่าง</a></li>
+        <li><a href="search.html">ค้นหาช่าง</a></li>
+        <li><a href="about.html">เกี่ยวกับเรา</a></li>
+        <li><a href="profile.html">บัญชีของฉัน</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="profile.html" class="btn-register">สมัคร</a>
+        <a href="profile.html" class="btn-login">เข้าสู่ระบบ</a>
+      </div>
+    </div>
+
+    <!-- Mobile Hamburger Dropdown Menu -->
+    <nav class="mobile-dropdown" id="mobileDropdown" aria-label="เมนูหลักมือถือ">
+      <a href="categories.html" class="mobile-menu-item active">
+        <span>หมวดหมู่ช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="search.html" class="mobile-menu-item">
+        <span>ค้นหาช่าง</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="about.html" class="mobile-menu-item">
+        <span>เกี่ยวกับเรา</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+      <a href="profile.html" class="mobile-menu-item">
+        <span>บัญชีของฉัน</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Categories Content -->
+  <main class="categories-page">
+    <div class="container">
+
+      <!-- 1. ช่างไฟ -->
+      <section id="electrician" class="category-section">
+        <h2 class="category-section-title">ช่างไฟ</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-elec-1.jpg" alt="เปลี่ยนหลอดไฟ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">เปลี่ยนหลอดไฟ</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-elec-2.jpg" alt="ปรับแต่งดวงไฟ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ปรับแต่งดวงไฟ</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-elec-3.jpg" alt="เดินสายไฟ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">เดินสายไฟ</p>
+              <p class="cat-card-price">2000-3200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+      <!-- 2. ช่างประปา -->
+      <section id="plumber" class="category-section">
+        <h2 class="category-section-title">ช่างประปา</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/istockphoto-2156183388-612x612.jpg" alt="วางท่อน้ำ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">วางท่อน้ำ</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (7).jpg" alt="เปลี่ยนปั๊มน้ำ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">เปลี่ยนปั๊มน้ำ</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (8).jpg" alt="ซ่อมก๊อกน้ำ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ซ่อมก๊อกน้ำ</p>
+              <p class="cat-card-price">500-1500 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+      <!-- 3. ช่างไม้ -->
+      <section id="carpenter" class="category-section">
+        <h2 class="category-section-title">ช่างไม้</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (9).jpg" alt="งานซ่อมเฟอร์นิเจอร์">
+            <div class="cat-card-body">
+              <p class="cat-card-title">งานซ่อมเฟอร์นิเจอร์</p>
+              <p class="cat-card-price">500-1000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-wood-2.jpg" alt="โครงหลังคาไม้">
+            <div class="cat-card-body">
+              <p class="cat-card-title">โครงหลังคาไม้</p>
+              <p class="cat-card-price">2500-5000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (11).jpg" alt="งานไม้ทั่วไป">
+            <div class="cat-card-body">
+              <p class="cat-card-title">งานไม้ทั่วไป</p>
+              <p class="cat-card-price">500-1000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+      <!-- 4. ช่างยนต์ -->
+      <section id="mechanic" class="category-section">
+        <h2 class="category-section-title">ช่างยนต์</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (12).jpg" alt="เช็คระยะเปลี่ยนถ่าย">
+            <div class="cat-card-body">
+              <p class="cat-card-title">เช็คระยะเปลี่ยนถ่าย</p>
+              <p class="cat-card-price">800-1500 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-auto-2.jpg" alt="ซ่อมเครื่องยนต์">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ซ่อมเครื่องยนต์</p>
+              <p class="cat-card-price">1500-2000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (14).jpg" alt="เช็คระบบเบรก">
+            <div class="cat-card-body">
+              <p class="cat-card-title">เช็คระบบเบรก</p>
+              <p class="cat-card-price">350-800 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+      <!-- 5. ช่างแอร์ -->
+      <section id="aircon" class="category-section">
+        <h2 class="category-section-title">ช่างแอร์</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-air-1.jpg" alt="ติดตั้งและซ่อมแอร์">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ติดตั้งและซ่อมแอร์</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-air-2.jpg" alt="ล้างแอร์">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ล้างแอร์</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/cat-air-3.jpg" alt="ติดตั้งคอยล์ร้อนแอร์">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ติดตั้งคอยล์ร้อนแอร์</p>
+              <p class="cat-card-price">900-1200 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+      <!-- 6. ช่างกุญแจ -->
+      <section id="locksmith" class="category-section">
+        <h2 class="category-section-title">ช่างกุญแจ</h2>
+        <div class="card-grid-3">
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (17).jpg" alt="ปั๊มกุญแจ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ปั๊มกุญแจ</p>
+              <p class="cat-card-price">200-500 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (18).jpg" alt="ซ่อมลูกบิดประตู">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ซ่อมลูกบิดประตู</p>
+              <p class="cat-card-price">800-1000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <img class="cat-card-img" src="images/images (16).jpg" alt="ปลดล็อกกุญแจ">
+            <div class="cat-card-body">
+              <p class="cat-card-title">ปลดล็อกกุญแจ</p>
+              <p class="cat-card-price">800-1000 บาท</p>
+              <div class="stars" aria-label="5 ดาว">★★★★★</div>
+            </div>
+          </article>
+        </div>
+        <div class="btn-center-wrap">
+          <a href="search.html" class="btn-yellow">ดูเพิ่มเติม</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-logo">
+          <a href="index.html" class="logo-link" aria-label="CAN FIX">
+            <img src="images/logo-canfix.png" alt="CAN FIX" class="brand-logo">
+          </a>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h3>ติดต่อเรา</h3>
+            <ul>
+              <li><a href="#">โทร</a></li>
+              <li><a href="#">อีเมล.com</a></li>
+              <li><a href="#">ที่อยู่</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>เมนู</h3>
+            <ul>
+              <li><a href="#">โปรโมชั่น</a></li>
+              <li><a href="#">ศูนย์ช่วยเหลือ</a></li>
+              <li><a href="#">คำถามที่พบบ่อย</a></li>
+              <li><a href="#">สมัครเป็นช่าง</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>แคนฟิก</h3>
+            <ul>
+              <li><a href="#">ข้อกำหนดและเงื่อนไข</a></li>
+              <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 CANFIX.com</div>
+  </footer>
+
+  <script>
+    (function () {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileDropdown = document.getElementById('mobileDropdown');
+      if (!hamburgerBtn || !mobileDropdown) return;
+
+      hamburgerBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const isOpen = mobileDropdown.classList.toggle('open');
+        hamburgerBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!mobileDropdown.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          mobileDropdown.classList.remove('open');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
